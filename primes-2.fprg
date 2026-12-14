@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="primes-2"/>
+        <attribute name="authors" value="Asliddinov-Muxammada"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 04:03:12 "/>
+        <attribute name="created" value="QXNsaWRkaW5vdi1NdXhhbW1hZGE7UEMtMDY7MjAyNi0xMi0xNDsiMDM6Mzc6MjUgIjszNDky"/>
+        <attribute name="edited" value="QXNsaWRkaW5vdi1NdXhhbW1hZGE7UEMtMDY7MjAyNi0xMi0xNDsiMDQ6MDM6MTIgIjsxOzM1OTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="item" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="d" type="Integer" array="False" size=""/>
+            <declare name="found" type="Boolean" array="False" size=""/>
+            <input variable="item"/>
+            <input variable="n"/>
+            <if expression="n &lt;2">
+                <then>
+                    <output expression="n &amp;&quot;&#1053;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1086;&#1077;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="d" expression="2"/>
+                    <assign variable="found" expression="false"/>
+                    <while expression="d*d&lt;= n and not found">
+                        <if expression="n % d == 0">
+                            <then>
+                                <assign variable="found" expression="true"/>
+                            </then>
+                            <else>
+                                <assign variable="d" expression="d+1"/>
+                            </else>
+                        </if>
+                        <if expression="found">
+                            <then>
+                                <output expression="n &amp;&quot;-&#1089;&#1086;c&#1090;&#1072;&#1074;&#1085;&#1086;&#1081;,&#1076;&#1077;&#1083;&#1080;&#1090;&#1077;&#1083;&#1100;&quot;&amp; d" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="n &amp; &quot;-&#1087;&#1088;&#1086;&#1089;&#1090;&#1086;&#1077;&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </while>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
