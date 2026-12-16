@@ -4,9 +4,9 @@
         <attribute name="name" value="primes-2"/>
         <attribute name="authors" value="Asliddinov-Muxammada"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-14 04:03:12 "/>
+        <attribute name="saved" value="2026-12-16 03:25:03 "/>
         <attribute name="created" value="QXNsaWRkaW5vdi1NdXhhbW1hZGE7UEMtMDY7MjAyNi0xMi0xNDsiMDM6Mzc6MjUgIjszNDky"/>
-        <attribute name="edited" value="QXNsaWRkaW5vdi1NdXhhbW1hZGE7UEMtMDY7MjAyNi0xMi0xNDsiMDQ6MDM6MTIgIjsxOzM1OTA="/>
+        <attribute name="edited" value="QXNsaWRkaW5vdi1NdXhhbW1hZGE7UEMtMDY7MjAyNi0xMi0xNjsiMDM6MjU6MDMgIjsyOzM1OTY="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -19,7 +19,7 @@
             <input variable="n"/>
             <if expression="n &lt;2">
                 <then>
-                    <output expression="n &amp;&quot;&#1053;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1086;&#1077;&quot;" newline="True"/>
+                    <output expression="n &amp;&quot;&#1053;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1086;&#1077;.&quot;" newline="True"/>
                 </then>
                 <else>
                     <assign variable="d" expression="2"/>
